@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manajemen Perpustakaan"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Bagian Input Buku -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data Buku"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Judul Buku" />
+
+        <EditText
+            android:id="@+id/etPengarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Pengarang" />
+
+        <EditText
+            android:id="@+id/etISBN"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ISBN" />
+
+        <EditText
+            android:id="@+id/etTahun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tahun Terbit"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etStok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stok"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnSimpanBuku"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Buku"
+            android:layout_marginBottom="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDDDD"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Bagian Input Anggota -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data Anggota"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNamaAnggota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Anggota" />
+
+        <EditText
+            android:id="@+id/etEmailAnggota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email Anggota"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/etNoHp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="No HP"
+            android:inputType="phone" />
+
+        <Button
+            android:id="@+id/btnSimpanAnggota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Anggota"
+            android:layout_marginBottom="16dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDDDD"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Bagian Transaksi & Laporan -->
+        <Button
+            android:id="@+id/btnPinjamBuku"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pinjam (ID 1 &amp; 1)"
+            android:backgroundTint="#FF9800" />
+
+        <Button
+            android:id="@+id/btnDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dashboard Statistik"
+            android:backgroundTint="#4CAF50" />
+
+        <Button
+            android:id="@+id/btnLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Laporan JOIN"
+            android:backgroundTint="#2196F3" />
+
+    </LinearLayout>
+</ScrollView>
